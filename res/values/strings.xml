@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻递</string>
+    <string name="app_subtitle">查快递 · 不登录 · 无广告</string>
+    <string name="notify_channel_name">物流动态</string>
+    <string name="notify_channel_desc">订阅的快递有新的物流信息时通知你</string>
+</resources>
